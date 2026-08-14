@@ -7,7 +7,7 @@ ADMIN_NAME = "James Mwanri"
 ADMIN_PASSWORD = "Password"
 
 # File to store customer data
-DATA_FILE = "customers_data.json"
+DATA_FILE = "customers_data.jso"
 
 # Dictionary to store customers
 customers = {}
