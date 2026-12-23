@@ -38,7 +38,7 @@ def get_non_empty_string(prompt: str) -> str:
         val = input(prompt).strip()
         if val:
             return val
-        print("Input cannot be empt. Please try again.")
+        print("Input cannot be empty. Please try again.")
 
 
 def secure_input(prompt: str = "Enter password: ") -> str:
